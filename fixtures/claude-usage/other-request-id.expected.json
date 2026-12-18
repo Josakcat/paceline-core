@@ -1,0 +1,14 @@
+{
+  "request_id": "paceline-6",
+  "answers": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    {"outcome": "numbers", "windows": {
+      "five_hour": {"used": 0, "resets_at": 1797544800},
+      "seven_day": {"used": 100, "resets_at": 1798153200.999}
+    }}
+  ]
+}

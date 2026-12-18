@@ -1,0 +1,6 @@
+{"type":"control_response","response":{"subtype":"success","request_id":"paceline-other","response":{"subscription_type":"pro","rate_limits_available":true,"rate_limits":{"five_hour":{"utilization":66,"resets_at":"2026-11-08T06:40:00Z"}}}}}
+{"type":"control_request","request_id":"paceline-6","request":{"subtype":"get_usage"}}
+{"type":"result","response":{"request_id":"paceline-6","response":{"rate_limits":{"five_hour":{"utilization":1}}}}}
+{"type":"control_response","response":{"subtype":"success","request_id":7,"response":{}}}
+{"type":"control_response","request_id":"paceline-6","response":{"subtype":"success","response":{}}}
+{"type":"control_response","response":{"subtype":"success","request_id":"paceline-6","response":{"subscription_type":"pro","rate_limits_available":true,"rate_limits":{"five_hour":{"utilization":0,"resets_at":"2026-12-18T05:00:00+07:00"},"seven_day":{"utilization":100,"resets_at":"2026-12-24T23:00:00.999999Z"}}}}}

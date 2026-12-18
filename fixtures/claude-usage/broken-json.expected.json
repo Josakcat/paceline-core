@@ -1,0 +1,13 @@
+{
+  "request_id": "paceline-7",
+  "answers": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    {"outcome": "signed_out", "windows": {}}
+  ]
+}

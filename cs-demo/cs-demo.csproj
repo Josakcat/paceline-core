@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RootNamespace>PacelineCoreDemo</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Built by scripts/build-cs.sh: generated/paceline_core.cs (compiled by default) and the dylib, copied next to the exe. -->
+    <None Include="generated/libpaceline_core.dylib" CopyToOutputDirectory="PreserveNewest" Link="libpaceline_core.dylib" />
+  </ItemGroup>
+</Project>

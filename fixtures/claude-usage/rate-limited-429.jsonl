@@ -1,0 +1,2 @@
+{"type":"control_response","response":{"subtype":"success","request_id":"paceline-4","response":{"subscription_type":"max","rate_limits_available":true,"rate_limits":null}}}
+{"type":"control_response","response":{"subtype":"success","request_id":"paceline-4","response":{"subscription_type":"pro","rate_limits_available":true,"rate_limits":{"five_hour":{"utilization":null,"resets_at":null},"extra_usage":{"utilization":null}}}}}

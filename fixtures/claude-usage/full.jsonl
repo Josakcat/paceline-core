@@ -1,0 +1,2 @@
+{"type":"system","subtype":"init","session_id":"00000000-0000-0000-0000-000000000000","tools":[]}
+{"type":"control_response","response":{"subtype":"success","request_id":"paceline-1","response":{"subscription_type":"pro","rate_limits_available":true,"rate_limits":{"five_hour":{"utilization":66,"resets_at":"2026-11-08T06:40:00.287921+00:00"},"seven_day":{"utilization":12,"resets_at":"2026-11-14T19:00:00+00:00"},"extra_usage":{"utilization":null}}}}}

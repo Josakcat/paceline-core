@@ -1,0 +1,15 @@
+{
+  "request_id": "paceline-5",
+  "answers": [
+    {"outcome": "empty", "windows": {}},
+    {"outcome": "empty", "windows": {}},
+    {"outcome": "empty", "windows": {}},
+    {"outcome": "empty", "windows": {}},
+    {"outcome": "empty", "windows": {}},
+    {"outcome": "empty", "windows": {}},
+    {"outcome": "empty", "windows": {}},
+    {"outcome": "numbers", "windows": {
+      "seven_day": {"used": 1, "resets_at": null}
+    }}
+  ]
+}

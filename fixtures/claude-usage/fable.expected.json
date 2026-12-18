@@ -1,0 +1,17 @@
+{
+  "request_id": "paceline-2",
+  "answers": [
+    {"outcome": "numbers", "windows": {
+      "seven_day": {"used": 12, "resets_at": 1794682800},
+      "seven_day_fable": {"used": 40, "resets_at": 1794708000}
+    }},
+    {"outcome": "numbers", "windows": {
+      "five_hour": {"used": 5.5, "resets_at": 1797501600},
+      "seven_day_fable": {"used": 7, "resets_at": 1797926400.5}
+    }},
+    {"outcome": "empty", "windows": {}},
+    {"outcome": "numbers", "windows": {
+      "seven_day": {"used": 20, "resets_at": null}
+    }}
+  ]
+}

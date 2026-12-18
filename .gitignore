@@ -1,0 +1,7 @@
+/target
+swift-demo/.build
+swift-demo/paceline_coreFFI.xcframework
+swift-demo/Sources/PacelineCore/paceline_core.swift
+cs-demo/bin
+cs-demo/obj
+cs-demo/generated
