@@ -1,14 +1,18 @@
 #!/bin/bash
 # Universal static lib (arm64 + x86_64) → paceline_coreFFI.xcframework + Swift
 # bindings, copied into swift-demo. Safe to run again.
-# Builds in ~/Library/Caches/paceline-core (the repo is on iCloud Desktop).
+#   CARGO_TARGET_DIR   cargo's build folder (default: ./target)
+#   PACELINE_CORE_OUT  where the xcframework and bindings go (default: $CARGO_TARGET_DIR/mac)
 set -euo pipefail
+CALLER=$PWD
 cd "$(dirname "$0")/.."
 ROOT=$PWD
 export PATH="$HOME/.cargo/bin:/opt/homebrew/opt/rustup/bin:$PATH"
-export CARGO_TARGET_DIR="${CARGO_TARGET_DIR:-$HOME/Library/Caches/paceline-core/target}"
+export CARGO_TARGET_DIR="${CARGO_TARGET_DIR:-$ROOT/target}"
+[[ $CARGO_TARGET_DIR = /* ]] || CARGO_TARGET_DIR="$CALLER/$CARGO_TARGET_DIR"
 export MACOSX_DEPLOYMENT_TARGET="${MACOSX_DEPLOYMENT_TARGET:-14.0}"
-OUT="$CARGO_TARGET_DIR/../mac"
+OUT="${PACELINE_CORE_OUT:-$CARGO_TARGET_DIR/mac}"
+[[ $OUT = /* ]] || OUT="$CALLER/$OUT"
 LIB=libpaceline_core.a
 start=$(date +%s)
 
@@ -37,4 +41,5 @@ mkdir -p swift-demo/Sources/PacelineCore
 cp "$OUT/swift/paceline_core.swift" swift-demo/Sources/PacelineCore/
 
 echo "universal .a: $(stat -f %z "$OUT/$LIB") bytes"
+echo "out: $OUT"
 echo "build-mac: $(( $(date +%s) - start )) s"

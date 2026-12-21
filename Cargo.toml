@@ -4,6 +4,8 @@ version = "0.1.0"
 edition = "2021"
 license = "MIT"
 publish = false
+description = "The shared core of Paceline (Mac and Windows), called from Swift and C# through UniFFI"
+repository = "https://github.com/Josakcat/paceline-core"
 
 [lib]
 crate-type = ["staticlib", "cdylib", "lib"]
