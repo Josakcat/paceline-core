@@ -2,9 +2,9 @@
 
 The shared core of [Paceline](https://github.com/Josakcat/paceline), the
 menu-bar meter for how much of each AI plan is left. Paceline on Mac (Swift)
-and Paceline on Windows (C#) both call this Rust library, so a file format is
-read the same way on both. The bindings are made with
-[UniFFI](https://github.com/mozilla/uniffi-rs).
+calls this Rust library. The Windows version (C#), which isn't out yet, is
+meant to use it too, so a file format is read the same way on both. The
+bindings are made with [UniFFI](https://github.com/mozilla/uniffi-rs).
 
 Like Paceline, it only reads text it is given. It opens no files, makes no
 network calls and handles no tokens.
